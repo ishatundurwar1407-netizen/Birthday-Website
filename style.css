@@ -1,0 +1,747 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff5f8;
+    color: #333;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #ffb6c1,
+        #ffc0cb,
+        #f8c8dc,
+        #ffffff
+    );
+
+    padding: 30px;
+}
+
+
+.hero-content h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+
+.hero-content h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 70px;
+    color: #e84393;
+}
+
+
+.hero-content h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+
+.hero-content p {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 18px;
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+
+    background: #e84393;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 30px;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    background: #c2185b;
+    transform: scale(1.05);
+}
+
+
+/* GALLERY */
+
+.gallery-section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+
+.gallery-section h2 {
+    font-size: 40px;
+    color: #e84393;
+}
+
+
+.subtitle {
+    margin: 10px 0 40px;
+    color: #777;
+}
+
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    gap: 25px;
+}
+
+
+.photo-card {
+    width: 250px;
+
+    background: white;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+
+.photo-card:hover {
+    transform: translateY(-10px);
+}
+
+
+.photo-card img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+
+.photo-card p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+
+/* LETTER */
+
+.letter-section {
+
+    padding: 80px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #fff
+    );
+
+    display: flex;
+    justify-content: center;
+}
+
+
+.letter {
+
+    max-width: 750px;
+
+    background: white;
+
+    padding: 50px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+.letter h2 {
+    text-align: center;
+
+    color: #e84393;
+
+    font-size: 35px;
+
+    margin-bottom: 30px;
+}
+
+
+.letter p {
+    margin: 15px 0;
+
+    line-height: 1.8;
+
+    font-size: 17px;
+}
+
+
+.letter h3 {
+    text-align: center;
+
+    color: #e84393;
+
+    margin-top: 30px;
+}
+
+
+.signature {
+
+    text-align: right;
+
+    margin-top: 30px;
+
+    font-family: 'Pacifico', cursive;
+
+    font-size: 22px !important;
+}
+
+
+/* REASONS */
+
+.reasons {
+
+    padding: 80px 10%;
+
+    text-align: center;
+}
+
+
+.reasons h2 {
+
+    font-size: 40px;
+
+    color: #e84393;
+
+    margin-bottom: 50px;
+}
+
+
+.reason-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
+}
+
+
+.reason-card {
+
+    width: 280px;
+
+    background: white;
+
+    padding: 30px 20px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+
+.reason-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+.reason-card span {
+
+    font-size: 50px;
+}
+
+
+.reason-card h3 {
+
+    margin: 15px 0;
+
+    color: #e84393;
+}
+
+
+.reason-card p {
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+
+/* FINAL SECTION */
+
+.final-section {
+
+    padding: 100px 20px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #ff9a9e,
+        #fad0c4
+    );
+
+    color: white;
+}
+
+
+.final-section h1 {
+
+    font-family: 'Pacifico', cursive;
+
+    font-size: 60px;
+}
+
+
+.final-section p {
+
+    max-width: 600px;
+
+    margin: 25px auto;
+
+    font-size: 18px;
+}
+
+
+.final-section h2 {
+
+    font-size: 30px;
+}
+
+
+.cake {
+
+    font-size: 100px;
+
+    margin-top: 30px;
+
+    animation: bounce 2s infinite;
+}
+
+
+@keyframes bounce {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+/* FOOTER */
+
+footer {
+
+    text-align: center;
+
+    padding: 20px;
+
+    background: #e84393;
+
+    color: white;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 50px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    .gallery-section h2,
+    .reasons h2 {
+        font-size: 30px;
+    }
+
+    .letter {
+        padding: 30px 20px;
+    }
+
+    .final-section h1 {
+        font-size: 45px;
+    }
+
+}
+
+/* SURPRISE SECTION */
+
+.surprise-section {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff0f5;
+}
+
+.surprise-section h2 {
+    color: #e84393;
+    font-size: 35px;
+}
+
+.surprise-section p {
+    margin: 15px 0 30px;
+}
+
+/* Hide checkbox */
+
+#surprise {
+    display: none;
+}
+
+/* Button */
+
+.surprise-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #e84393;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.surprise-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Hidden message */
+
+.hidden-message {
+    max-width: 600px;
+    margin: 30px auto 0;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+
+    display: none;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Show message when clicked */
+
+#surprise:checked ~ .hidden-message {
+    display: block;
+    animation: popup 0.6s ease;
+}
+
+/* Animation */
+
+@keyframes popup {
+
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.hearts {
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+/* INTERACTIVE CAKE SECTION */
+
+.cake-section {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #ffe0ec, #fff5f8);
+}
+
+.cake-section h2 {
+    color: #e84393;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.cake-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Hide checkbox */
+
+#cake-cut {
+    display: none;
+}
+
+/* Cake */
+
+.interactive-cake {
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* Whole cake */
+
+.whole-cake {
+    font-size: 150px;
+    transition: 0.5s;
+}
+
+/* Cut cake hidden initially */
+
+.cut-cake {
+    display: none;
+    font-size: 100px;
+    animation: cakePop 0.6s ease;
+}
+
+/* When cake is clicked */
+
+#cake-cut:checked + .interactive-cake .whole-cake {
+    display: none;
+}
+
+#cake-cut:checked + .interactive-cake .cut-cake {
+    display: block;
+}
+
+/* Message hidden initially */
+
+.cake-message {
+    display: none;
+    margin-top: 25px;
+    font-size: 22px;
+    color: #e84393;
+    font-weight: bold;
+}
+
+/* Show message after cake is cut */
+
+#cake-cut:checked ~ .cake-message {
+    display: block;
+    animation: cakePop 0.6s ease;
+}
+
+/* Animation */
+
+@keyframes cakePop {
+
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* BIRTHDAY POPUPS */
+
+.popup {
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: white;
+
+    padding: 25px 40px;
+
+    border-radius: 20px;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #e84393;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+    z-index: 1000;
+
+    opacity: 0;
+
+    animation: popupAnimation 3s ease forwards;
+}
+
+
+/* First popup */
+
+.popup1 {
+    animation-delay: 1s;
+}
+
+
+/* Second popup */
+
+.popup2 {
+    animation-delay: 4s;
+}
+
+
+/* Third popup */
+
+.popup3 {
+    animation-delay: 7s;
+}
+
+
+/* Animation */
+
+@keyframes popupAnimation {
+
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+
+    15% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    80% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+}
+/* GIFT SECTION */
+
+.gift-section {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff0f5;
+}
+
+.gift-section h2 {
+    color: #e84393;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.gift-section p {
+    margin-bottom: 35px;
+}
+
+/* Hide checkboxes */
+
+.gift-section input {
+    display: none;
+}
+
+/* Gift boxes */
+
+.gift-box {
+    display: inline-block;
+    font-size: 90px;
+    cursor: pointer;
+    margin: 20px;
+    transition: 0.3s;
+}
+
+.gift-box:hover {
+    transform: scale(1.2) rotate(5deg);
+}
+
+/* Messages */
+
+.gift-message {
+    display: none;
+    max-width: 500px;
+    margin: 15px auto 30px;
+    padding: 25px;
+    background: white;
+    color: #e84393;
+    font-size: 18px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Show Gift 1 Message */
+
+#gift1:checked ~ .message1 {
+    display: block;
+    animation: giftPop 0.5s ease;
+}
+
+/* Show Gift 2 Message */
+
+#gift2:checked ~ .message2 {
+    display: block;
+    animation: giftPop 0.5s ease;
+}
+
+/* Show Gift 3 Message */
+
+#gift3:checked ~ .message3 {
+    display: block;
+    animation: giftPop 0.5s ease;
+}
+
+/* Animation */
+
+@keyframes giftPop {
+
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
